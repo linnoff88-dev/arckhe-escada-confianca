@@ -4,7 +4,7 @@
 
 🎬 Vídeo 2: https://www.youtube.com/watch?v=8GDrMRq15rc
 
-[![Escada da confiança — seu agente só diz pronto depois de provar](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-escada-confianca/guia/)
+[![Escada da confiança — seu agente só diz pronto depois de provar](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-escada-confianca/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -44,4 +44,4 @@ O método é da **Lauren Tan** (@poteto), engenheira de software na SpaceXAI (ti
 - Palestra "All Code Is Slop (Except Mine)" (AI Engineer): https://www.youtube.com/watch?v=O_zcc6Xl12g
 - Perfil: https://x.com/poteto
 
-Detalhes em [CREDITOS.md](CREDITOS.md). Licença MIT. Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-escada-confianca).
+Detalhes em [CREDITOS.md](CREDITOS.md). Licença MIT. Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-escada-confianca/guia/index.html).
