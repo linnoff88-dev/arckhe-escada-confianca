@@ -4,7 +4,7 @@
 
 🎬 2nd video: https://www.youtube.com/watch?v=8GDrMRq15rc
 
-[![Trust ladder — your agent only says done after it proves it](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Trust ladder — your agent only says done after it proves it](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-escada-confianca/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ When the AI says “done” without testing, you are the one who checks, and tha
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-escada-confianca/
 
 ## The kit
 

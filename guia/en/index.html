@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trust ladder — your agent only says done after it proves it</title>
 <meta name="description" content="You ask the AI for something, it says done, and you lose the afternoon checking. With the trust ladder, engineer Lauren Tan's method, your agent only says done after it proves it. Free kit for Claude Code and Codex.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-escada-confianca/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-escada-confianca/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-escada-confianca/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1000px){nav .links a.sec[href="#origem"],nav .links a.sec[href="#comecar"]{display:none}}
   @media(max-width:760px){nav .links a.sec{display:none}}
@@ -86,7 +87,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
@@ -125,7 +126,7 @@
     <a class="sec" href="#tecnico">Kit (technical)</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/escada-confianca" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-escada-confianca" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -138,17 +139,17 @@
       <p class="lead">You ask the AI for something, it says done, and you lose the afternoon checking. A SpaceX engineer woke up to 20 finished deliveries from her agents. With the trust ladder, your agent only says done after it proves it.</p>
       <div class="cta">
         <a class="btn" href="#problema">Get it in 5 minutes</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/escada-confianca" target="_blank" rel="noopener">See it on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-escada-confianca" target="_blank" rel="noopener">See it on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Trust ladder — your agent only says done after it proves it. A golden three-step ladder with a humanoid robot on the first step and a check-mark seal at the top"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Trust ladder — your agent only says done after it proves it. A golden three-step ladder with a humanoid robot on the first step and a check-mark seal at the top"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In short</span>
   <p>When the AI says “done” without testing, you are the one who checks, and that eats the afternoon. The <strong>trust ladder</strong> is a three-step method so your coding agent (Claude Code or Codex) only delivers with proof: it uses what it built the way a user would and shows a receipt, it passes an evaluation with a score of 10 out of 10, and it turns each repeated mistake into a rule the computer enforces on its own. It is for people who already use AI agents on code and want to check less. The kit has ready-to-paste texts for your project and an example that runs with plain Python.</p>
-  <figure class="grade"><img src="../assets/banner-grade-en.jpg" alt="Trust ladder — the agent proves what it did, a receipt of what it saw, a score from 0 to 10, a judge from another model, the mistake becomes a rule, an example that runs in Python" loading="lazy"></figure>
+  <figure class="grade"><img src="../assets/../capa/capa.png" alt="Trust ladder — the agent proves what it did, a receipt of what it saw, a score from 0 to 10, a judge from another model, the mistake becomes a rule, an example that runs in Python" loading="lazy"></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -271,7 +272,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Download the kit</h3>
     <p>Clone the repository and go into the folder.</p>
-<pre><span class="k">git clone https://github.com/linnoff88-dev/escada-confianca.git</span>
+<pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-escada-confianca.git</span>
 <span class="k">cd escada-confianca</span></pre>
   </div></div>
 
@@ -361,7 +362,7 @@ and run everything."</span></pre>
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">Claude Code</div><div class="pill">Codex</div><div class="pill">MIT</div>
     <p style="margin-top:18px">Trust ladder · v1.0.0 · method by <a href="#origem">Lauren Tan</a> ·
-      <a href="https://github.com/linnoff88-dev/escada-confianca">linnoff88-dev/escada-confianca</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-escada-confianca">linnoff88-dev/escada-confianca</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

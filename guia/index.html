@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Escada da confiança — seu agente só diz pronto depois de provar</title>
 <meta name="description" content="Você pede uma coisa para a IA, ela diz pronto, e você perde a tarde conferindo. Com a escada da confiança, o método da engenheira Lauren Tan, o seu agente só diz pronto depois de provar. Kit grátis para Claude Code e Codex.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-escada-confianca/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-escada-confianca/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-escada-confianca/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1000px){nav .links a.sec[href="#origem"],nav .links a.sec[href="#comecar"]{display:none}}
   @media(max-width:760px){nav .links a.sec{display:none}}
@@ -86,7 +87,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
@@ -125,7 +126,7 @@
     <a class="sec" href="#tecnico">Kit (técnico)</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/escada-confianca" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-escada-confianca" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -138,17 +139,17 @@
       <p class="lead">Você pede uma coisa para a IA, ela diz pronto, e você perde a tarde conferindo. Uma engenheira da SpaceX acordou com 20 entregas prontas dos agentes dela. Com a escada da confiança, o seu agente só diz pronto depois de provar.</p>
       <div class="cta">
         <a class="btn" href="#problema">Entender em 5 minutos</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/escada-confianca" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-escada-confianca" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Escada da confiança — seu agente só diz pronto depois de provar. Escada dourada de três degraus com um robô humanoide no primeiro degrau e um selo de visto no alto"></figure>
+    <figure><img src="../capa/capa.png" alt="Escada da confiança — seu agente só diz pronto depois de provar. Escada dourada de três degraus com um robô humanoide no primeiro degrau e um selo de visto no alto"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
   <p>Quando a IA diz “pronto” sem ter testado, quem confere é você, e isso come a tarde. A <strong>escada da confiança</strong> é um método em três degraus para o seu agente de programaçêo (Claude Code ou Codex) só entregar com prova: ele usa o que fez como um usuário e mostra um recibo, passa numa avaliaçêo com nota 10 de 10 e transforma cada erro repetido numa regra que o computador cobra sozinho. É para quem já usa agentes de IA no código e quer conferir menos. O kit traz textos prontos para colar no seu projeto e um exemplo que roda só com Python.</p>
-  <figure class="grade"><img src="assets/banner-grade.jpg" alt="Escada da confiança — o agente prova o que fez, recibo do que viu, nota de 0 a 10, juiz de outro modelo, o erro vira regra, exemplo que roda em Python" loading="lazy"></figure>
+  <figure class="grade"><img src="assets/../capa/capa.png" alt="Escada da confiança — o agente prova o que fez, recibo do que viu, nota de 0 a 10, juiz de outro modelo, o erro vira regra, exemplo que roda em Python" loading="lazy"></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -271,7 +272,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Baixe o kit</h3>
     <p>Clone o repositório e entre na pasta.</p>
-<pre><span class="k">git clone https://github.com/linnoff88-dev/escada-confianca.git</span>
+<pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-escada-confianca.git</span>
 <span class="k">cd escada-confianca</span></pre>
   </div></div>
 
@@ -360,7 +361,7 @@ e rode tudo."</span></pre>
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">Claude Code</div><div class="pill">Codex</div><div class="pill">MIT</div>
     <p style="margin-top:18px">Escada da confiança · v1.0.0 · método de <a href="#origem">Lauren Tan</a> ·
-      <a href="https://github.com/linnoff88-dev/escada-confianca">linnoff88-dev/escada-confianca</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-escada-confianca">linnoff88-dev/escada-confianca</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

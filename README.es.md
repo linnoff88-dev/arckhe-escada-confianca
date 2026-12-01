@@ -4,7 +4,7 @@
 
 🎬 2.º video: https://www.youtube.com/watch?v=8GDrMRq15rc
 
-[![Escalera de la confianza — tu agente solo dice listo después de probarlo](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Escalera de la confianza — tu agente solo dice listo después de probarlo](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-escada-confianca/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ Cuando la IA dice “listo” sin haber probado, quien revisa eres tú, y eso se
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-escada-confianca/
 
 ## El kit
 
