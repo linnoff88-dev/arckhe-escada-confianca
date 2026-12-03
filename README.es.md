@@ -44,4 +44,4 @@ El método es de **Lauren Tan** (@poteto), ingeniera de software en SpaceXAI (eq
 - Charla "All Code Is Slop (Except Mine)" (AI Engineer): https://www.youtube.com/watch?v=O_zcc6Xl12g
 - Perfil: https://x.com/poteto
 
-Detalles en [CREDITOS.md](CREDITOS.md) (en portugués). Licencia MIT. Hecho por [ARCKHÉ AI](https://ARCKHÉ AI).
+Detalles en [CREDITOS.md](CREDITOS.md) (en portugués). Licencia MIT. Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
