@@ -4,7 +4,7 @@
 
 🎬 2.º video: https://www.youtube.com/watch?v=8GDrMRq15rc
 
-[![Escalera de la confianza — tu agente solo dice listo después de probarlo](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-escada-confianca/
+[![Escalera de la confianza — tu agente solo dice listo después de probarlo](https://linnoff88-dev.github.io/arckhe-escada-confianca/guia/)](https://linnoff88-dev.github.io/arckhe-escada-confianca/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

@@ -4,7 +4,7 @@
 
 🎬 2nd video: https://www.youtube.com/watch?v=8GDrMRq15rc
 
-[![Trust ladder — your agent only says done after it proves it](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-escada-confianca/
+[![Trust ladder — your agent only says done after it proves it](https://linnoff88-dev.github.io/arckhe-escada-confianca/guia/)](https://linnoff88-dev.github.io/arckhe-escada-confianca/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
